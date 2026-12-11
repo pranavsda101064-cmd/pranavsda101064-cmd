@@ -123,25 +123,31 @@
     </g>
 
     <!-- Playful Mario-Style Pixel Question Block & Coin -->
-    <g transform="translate(596, 46)" shape-rendering="crispEdges" class="q-block">
-      <rect x="0" y="0" width="22" height="22" rx="2" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
-      <rect x="3" y="3" width="2" height="2" fill="#fef08a"/>
-      <rect x="17" y="3" width="2" height="2" fill="#fef08a"/>
-      <rect x="3" y="17" width="2" height="2" fill="#fef08a"/>
-      <rect x="17" y="17" width="2" height="2" fill="#fef08a"/>
-      <text x="11" y="16.5" text-anchor="middle" font-size="14" font-weight="800" fill="#fffbeb" class="sans">?</text>
-      <!-- Floating Coin Above -->
-      <g class="coin-bob" transform="translate(6, -18)">
-        <rect x="0" y="0" width="10" height="13" rx="3" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
-        <rect x="4" y="3" width="2" height="7" fill="#fef9c3"/>
+    <g transform="translate(596, 46)" shape-rendering="crispEdges">
+      <g class="q-block">
+        <rect x="0" y="0" width="22" height="22" rx="2" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+        <rect x="3" y="3" width="2" height="2" fill="#fef08a"/>
+        <rect x="17" y="3" width="2" height="2" fill="#fef08a"/>
+        <rect x="3" y="17" width="2" height="2" fill="#fef08a"/>
+        <rect x="17" y="17" width="2" height="2" fill="#fef08a"/>
+        <text x="11" y="16.5" text-anchor="middle" font-size="14" font-weight="800" fill="#fffbeb" class="sans">?</text>
+        <!-- Floating Coin Above -->
+        <g transform="translate(6, -18)">
+          <g class="coin-bob">
+            <rect x="0" y="0" width="10" height="13" rx="3" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+            <rect x="4" y="3" width="2" height="7" fill="#fef9c3"/>
+          </g>
+        </g>
       </g>
     </g>
 
     <!-- Gentle Meadow Butterfly -->
-    <g transform="translate(495, 58)" shape-rendering="crispEdges" class="bfly">
-      <rect x="0" y="2" width="3" height="3" fill="#fde047"/>
-      <rect x="5" y="2" width="3" height="3" fill="#fde047"/>
-      <rect x="3" y="3" width="2" height="4" fill="#065f46"/>
+    <g transform="translate(580, 108)" shape-rendering="crispEdges">
+      <g class="bfly">
+        <rect x="0" y="2" width="4" height="4" fill="#fde047"/>
+        <rect x="6" y="2" width="4" height="4" fill="#fde047"/>
+        <rect x="4" y="3" width="2" height="5" fill="#065f46"/>
+      </g>
     </g>
 
     <!-- Soft Glass Backdrop Behind Left Typography for Crisp Readability -->
