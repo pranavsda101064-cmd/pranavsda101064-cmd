@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 154" width="100%" height="154" role="img" aria-label="Pixel Companion: Greeting, Cat Chase, and Cozy Loaf">
   <defs>
     <linearGradient id="roomBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#f1f5f9"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
     </linearGradient>
 
-    <radialGradient id="sunGlow" cx="84%" cy="38%" r="32%">
-      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.32"/>
-      <stop offset="60%" stop-color="#bae6fd" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    <radialGradient id="sunGlow" cx="84%" cy="38%" r="34%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#bae6fd" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
 
     <clipPath id="roomClip">
@@ -304,5 +304,5 @@
     </g>
   </g>
 
-  <rect x="1" y="1" width="998" height="152" rx="14" fill="none" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="1" y="1" width="998" height="152" rx="14" fill="none" stroke="#dbeafe" stroke-width="1.2"/>
 </svg>

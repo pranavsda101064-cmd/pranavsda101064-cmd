@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="100%" height="210" role="img" aria-label="Pranav N">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#f1f5f9"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
     </linearGradient>
 
-    <radialGradient id="skyMist" cx="79%" cy="48%" r="40%">
-      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.55"/>
-      <stop offset="60%" stop-color="#e0e7ff" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    <radialGradient id="skyMist" cx="79%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#e0e7ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
 
     <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
@@ -124,5 +124,5 @@
     </g>
   </g>
 
-  <rect x="1" y="1" width="998" height="208" rx="14" fill="none" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="1" y="1" width="998" height="208" rx="14" fill="none" stroke="#dbeafe" stroke-width="1.2"/>
 </svg>
