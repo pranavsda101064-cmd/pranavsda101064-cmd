@@ -18,20 +18,20 @@
 
 ### Projects
 
-| Project | Overview | Stack |
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[Project ATLAS (PJ06)](https://github.com/pranavsda101064-cmd/PJ06)** | Edge-only 3D SfM/MVS reconstruction and railway inspection on NVIDIA Jetson Orin Nano (8 GB) | `Python` `COLMAP` `PyTorch` `Jetson` |
-| **[PJ03 Edge Assistant](https://github.com/pranavsda101064-cmd/PJ03)** | Offline multimodal vision & voice assistant with YOLO11n, ByteTrack, 92-class species ID, and Qwen3-VL 8B | `YOLO11n` `Qwen3-VL` `ByteTrack` |
-| **[Medha LLM](https://github.com/pranavsda101064-cmd/MEDHA-LLM)** | Offline AI blackboard teacher generating schema-validated lessons, chalkboard drawings, and narration | `Python` `Ollama` `Docling` `SQLite` |
-| **[SALUS](https://github.com/pranavsda101064-cmd/SALUS)** | Data identity and ghost-copy forensics platform using Data DNA, canary rows, and an MLP autoencoder | `Flutter Web` `Django DRF` `scikit-learn` |
-| **[ZUUM](https://github.com/pranavsda101064-cmd/ZUUM)** | Unified mobility & logistics platform with Flutter apps, Django Channels dispatch, MapLibre & Valhalla | `Flutter` `Django` `Celery` `MapLibre` |
-| **[Auto-Corrector](https://github.com/pranavsda101064-cmd/Auto-corrector)** | Automated evaluation and browser task runner with persistent job tracking and a web dashboard | `Python` `Automation` |
+| **[Project ATLAS (PJ06)](https://github.com/pranavsda101064-cmd/PJ06)** | Turns photos and videos into interactive 3D maps and railway inspection reports | `Python` `COLMAP` `PyTorch` |
+| **[PJ03](https://github.com/pranavsda101064-cmd/PJ03)** | Vision and voice assistant that detects people and animals, understands scenes, and runs a live dashboard | `YOLO11n` `Qwen3-VL` `Python` |
+| **[Medha LLM](https://github.com/pranavsda101064-cmd/MEDHA-LLM)** | AI blackboard teacher that generates lessons, draws them on a chalkboard, and explains them aloud | `Python` `Ollama` `SQLite` |
+| **[SALUS](https://github.com/pranavsda101064-cmd/SALUS)** | Data leak investigation app that detects copied files, tracks lineage, and scores security risks | `Flutter` `Django` `scikit-learn` |
+| **[ZUUM](https://github.com/pranavsda101064-cmd/ZUUM)** | Ride-hailing and goods delivery platform with customer/driver mobile apps and live map routing | `Flutter` `Django` `MapLibre` |
+| **[Auto-Corrector](https://github.com/pranavsda101064-cmd/Auto-corrector)** | Web tool and automated runner for rewriting and fixing highlighted `.docx` and `.pdf` documents | `Python` `Automation` |
 
 ---
 
 ### Stack
 
-- **AI & Edge:** `Python` `PyTorch` `OpenCV` `NVIDIA Jetson` `Ollama` `scikit-learn`
+- **AI & Vision:** `Python` `PyTorch` `OpenCV` `Ollama` `scikit-learn`
 - **Web & Mobile:** `Django` `FastAPI` `Flutter` `Dart` `PostgreSQL` `Linux`
 
 ---

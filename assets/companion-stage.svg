@@ -264,10 +264,10 @@
             <g transform="translate(-185, -52)">
               <rect x="0" y="0" width="318" height="34" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
               <text x="159" y="21" text-anchor="middle" font-size="11.2" fill="#334155" class="sans tl1">
-                catching a cat is harder than debugging CUDA...
+                catching a cat is harder than fixing bugs...
               </text>
               <text x="159" y="21" text-anchor="middle" font-size="11.2" fill="#0f172a" class="sans tl2">
-                thinking about life, coffee, and clean code.
+                thinking about life, coffee, and what to build next.
               </text>
               <text x="159" y="21" text-anchor="middle" font-size="11.2" fill="#0284c7" class="sans tl3">
                 feel free to explore the projects below!

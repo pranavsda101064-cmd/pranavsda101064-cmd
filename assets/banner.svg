@@ -42,10 +42,10 @@
     <g transform="translate(48, 66)">
       <text x="0" y="22" font-size="42" font-weight="700" fill="#0f172a" class="sans" letter-spacing="-0.8">Pranav N</text>
       <text x="0" y="54" font-size="15.5" font-weight="400" fill="#475569" class="sans">
-        Building edge AI, 3D vision, and offline-first software.
+        Building AI assistants, computer vision tools, and full-stack apps.
       </text>
-      <text x="0" y="84" font-size="13" font-weight="400" fill="#64748b" class="mono">
-        Jetson Orin · Local LLMs · Security &amp; Mobile
+      <text x="0" y="84" font-size="13" font-weight="400" fill="#64748b" class="sans">
+        From AI teachers and leak forensics to mobility apps and interactive maps.
       </text>
       <rect x="0" y="102" width="44" height="2.5" rx="1.2" fill="#0ea5e9" opacity="0.85"/>
     </g>
