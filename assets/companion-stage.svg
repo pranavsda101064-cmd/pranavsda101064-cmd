@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 154" width="100%" height="154" role="img" aria-label="Pixel Companion: Greeting, Cat Chase, and Cozy Loaf">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 162" width="100%" height="162" role="img" aria-label="Meadow Companion: Greeting, Cat Chase, and Cozy Loaf">
   <defs>
-    <linearGradient id="roomBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f0f9ff"/>
+    <linearGradient id="meadowBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
     </linearGradient>
 
-    <radialGradient id="sunGlow" cx="84%" cy="38%" r="34%">
-      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
-      <stop offset="60%" stop-color="#bae6fd" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    <radialGradient id="sunGlow" cx="84%" cy="32%" r="34%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#bbf7d0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#f0fdf4" stop-opacity="0"/>
     </radialGradient>
 
     <clipPath id="roomClip">
-      <rect x="1" y="1" width="998" height="152" rx="14"/>
+      <rect x="1" y="1" width="998" height="160" rx="14"/>
     </clipPath>
   </defs>
 
@@ -32,18 +32,18 @@
     @keyframes waveFlipB { 0%, 49% { opacity: 0; } 50%, 100% { opacity: 1; } }
 
     @keyframes chaseChar {
-      0%, 22%   { transform: translate(110px, 126px); }
-      31%       { transform: translate(270px, 122px); }
-      40%       { transform: translate(435px, 126px); }
-      48%       { transform: translate(585px, 122px); }
-      56%, 100% { transform: translate(670px, 126px); }
+      0%, 22%   { transform: translate(110px, 132px); }
+      31%       { transform: translate(270px, 128px); }
+      40%       { transform: translate(435px, 132px); }
+      48%       { transform: translate(585px, 128px); }
+      56%, 100% { transform: translate(670px, 132px); }
     }
     @keyframes chaseCat {
-      0%, 22%   { transform: translate(210px, 126px); }
-      30%       { transform: translate(390px, 114px); }
-      39%       { transform: translate(560px, 126px); }
-      47%       { transform: translate(730px, 114px); }
-      56%, 100% { transform: translate(860px, 126px); }
+      0%, 22%   { transform: translate(210px, 132px); }
+      30%       { transform: translate(390px, 120px); }
+      39%       { transform: translate(560px, 132px); }
+      47%       { transform: translate(730px, 120px); }
+      56%, 100% { transform: translate(860px, 132px); }
     }
 
     @keyframes cloudShow {
@@ -57,6 +57,7 @@
 
     @keyframes breathPx { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(1.5px); } }
     @keyframes zFloat   { 0% { opacity: 0; transform: translate(0, 0); } 35% { opacity: 0.9; } 100% { opacity: 0; transform: translate(6px, -14px); } }
+    @keyframes swayB    { 0%, 100% { transform: skewX(-3deg); } 50% { transform: skewX(4deg); } }
 
     .a-greet { animation: actGreet 20s infinite; }
     .a-chase { animation: actChase 20s infinite; }
@@ -78,67 +79,87 @@
     .zf1    { animation: zFloat 2.4s ease-out infinite; }
     .zf2    { animation: zFloat 2.4s ease-out 0.8s infinite; }
     .zf3    { animation: zFloat 2.4s ease-out 1.6s infinite; }
+    .g-sway { animation: swayB 3.6s ease-in-out infinite; transform-origin: bottom center; }
   </style>
 
-  <rect x="1" y="1" width="998" height="152" rx="14" fill="url(#roomBg)"/>
+  <rect x="1" y="1" width="998" height="160" rx="14" fill="url(#meadowBg)"/>
 
   <g clip-path="url(#roomClip)">
-    <rect x="0" y="0" width="1000" height="154" fill="url(#sunGlow)"/>
+    <rect x="0" y="0" width="1000" height="162" fill="url(#sunGlow)"/>
 
-    <!-- Subtle Studio Floor -->
-    <line x1="36" y1="126" x2="964" y2="126" stroke="#cbd5e1" stroke-width="1.5"/>
+    <!-- Distant Forest Trees & Bushes -->
+    <g opacity="0.45">
+      <circle cx="95" cy="145" r="46" fill="#86efac"/>
+      <circle cx="145" cy="150" r="38" fill="#6ee7b7"/>
+      <circle cx="910" cy="144" r="52" fill="#86efac"/>
+      <circle cx="860" cy="152" r="36" fill="#6ee7b7"/>
+    </g>
+
+    <!-- Shady Forest Tree on Right Side -->
+    <g shape-rendering="crispEdges" opacity="0.82">
+      <rect x="928" y="88" width="12" height="44" fill="#78350f"/>
+      <rect x="904" y="42" width="60" height="48" rx="12" fill="#10b981"/>
+      <rect x="914" y="28" width="40" height="22" rx="8" fill="#34d399"/>
+    </g>
+
+    <!-- Lush Grass Meadow Floor -->
+    <rect x="0" y="132" width="1000" height="30" fill="#86efac" opacity="0.65"/>
+    <line x1="0" y1="132" x2="1000" y2="132" stroke="#34d399" stroke-width="2"/>
+
+    <!-- Swaying Grass Tufts & Tiny Meadow Flowers -->
+    <g shape-rendering="crispEdges" class="g-sway">
+      <rect x="64" y="124" width="3" height="8" fill="#059669"/><rect x="70" y="126" width="3" height="6" fill="#10b981"/>
+      <rect x="195" y="125" width="3" height="7" fill="#059669"/><rect x="202" y="127" width="3" height="5" fill="#fde047"/>
+      <rect x="330" y="124" width="3" height="8" fill="#10b981"/><rect x="520" y="125" width="3" height="7" fill="#059669"/>
+      <rect x="612" y="126" width="3" height="6" fill="#ffffff"/><rect x="755" y="124" width="3" height="8" fill="#059669"/>
+      <rect x="890" y="125" width="3" height="7" fill="#10b981"/><rect x="896" y="123" width="3" height="4" fill="#fde047"/>
+    </g>
 
     <!-- ====================================================== -->
     <!-- ACT 1: GREETING VISITOR ON OPEN (0% - 22%)             -->
     <!-- ====================================================== -->
     <g class="a-greet">
-      <!-- Pixel Character in Sky-Blue Hoodie at (390, 126) -->
-      <g transform="translate(390, 126)" shape-rendering="crispEdges">
-        <rect x="-15" y="0" width="30" height="3" fill="#cbd5e1"/>
-        <rect x="-12" y="-6" width="9" height="6" fill="#0284c7"/>
-        <rect x="3" y="-6" width="9" height="6" fill="#0284c7"/>
-        <rect x="-12" y="-21" width="9" height="15" fill="#475569"/>
-        <rect x="3" y="-21" width="9" height="15" fill="#475569"/>
-        <!-- Sky Hoodie -->
-        <rect x="-15" y="-42" width="30" height="21" fill="#0284c7"/>
-        <rect x="-12" y="-42" width="24" height="18" fill="#38bdf8"/>
+      <!-- Pixel Character in Emerald Hoodie + Cap at (390, 132) -->
+      <g transform="translate(390, 132)" shape-rendering="crispEdges">
+        <rect x="-15" y="0" width="30" height="3" fill="#22c55e" opacity="0.4"/>
+        <rect x="-12" y="-6" width="9" height="6" fill="#047857"/>
+        <rect x="3" y="-6" width="9" height="6" fill="#047857"/>
+        <rect x="-12" y="-21" width="9" height="15" fill="#334155"/>
+        <rect x="3" y="-21" width="9" height="15" fill="#334155"/>
+        <!-- Emerald Hoodie -->
+        <rect x="-15" y="-42" width="30" height="21" fill="#059669"/>
+        <rect x="-12" y="-42" width="24" height="18" fill="#10b981"/>
         <rect x="-6" y="-39" width="3" height="9" fill="#ffffff"/>
         <rect x="3" y="-39" width="3" height="9" fill="#ffffff"/>
-        <!-- Left Arm -->
-        <rect x="-21" y="-39" width="6" height="15" fill="#0284c7"/>
+        <rect x="-21" y="-39" width="6" height="15" fill="#059669"/>
         <rect x="-21" y="-24" width="6" height="4" fill="#f7d5c0"/>
-        <!-- Waving Right Arm -->
         <g class="f-a">
-          <rect x="15" y="-54" width="6" height="15" fill="#38bdf8"/>
+          <rect x="15" y="-54" width="6" height="15" fill="#10b981"/>
           <rect x="15" y="-60" width="6" height="6" fill="#f7d5c0"/>
         </g>
         <g class="f-b">
-          <rect x="15" y="-48" width="9" height="6" fill="#38bdf8"/>
+          <rect x="15" y="-48" width="9" height="6" fill="#10b981"/>
           <rect x="21" y="-54" width="6" height="6" fill="#f7d5c0"/>
         </g>
-        <!-- Head & Hair -->
+        <!-- Head + Emerald Cap -->
         <rect x="-12" y="-63" width="24" height="21" fill="#f7d5c0"/>
-        <rect x="-15" y="-69" width="30" height="9" fill="#334155"/>
-        <rect x="-15" y="-60" width="3" height="6" fill="#334155"/>
-        <rect x="12" y="-60" width="3" height="6" fill="#334155"/>
-        <!-- Eyes & Smile -->
+        <rect x="-15" y="-69" width="30" height="9" fill="#059669"/>
+        <rect x="-15" y="-63" width="33" height="3" fill="#047857"/>
         <rect x="-6" y="-54" width="3" height="4" fill="#1e293b"/>
         <rect x="3" y="-54" width="3" height="4" fill="#1e293b"/>
-        <rect x="-3" y="-47" width="6" height="2" fill="#0284c7"/>
+        <rect x="-3" y="-47" width="6" height="2" fill="#047857"/>
       </g>
 
-      <!-- Character Welcome Bubble -->
-      <g transform="translate(175, 22)">
-        <rect x="0" y="0" width="194" height="28" rx="8" fill="#ffffff" stroke="#bae6fd" stroke-width="1.2"/>
-        <text x="97" y="18" text-anchor="middle" font-size="11.5" fill="#0f172a" class="sans">
+      <g transform="translate(175, 24)">
+        <rect x="0" y="0" width="194" height="28" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+        <text x="97" y="18" text-anchor="middle" font-size="11.5" fill="#064e3b" class="sans">
           Hey! Welcome to my repo!
         </text>
       </g>
 
-      <!-- Warm Ginger Pixel Cat at (475, 126) -->
-      <g transform="translate(475, 126)" shape-rendering="crispEdges">
-        <rect x="-12" y="0" width="24" height="3" fill="#cbd5e1"/>
-        <!-- Tail Wag -->
+      <!-- Ginger Pixel Cat at (475, 132) -->
+      <g transform="translate(475, 132)" shape-rendering="crispEdges">
+        <rect x="-12" y="0" width="24" height="3" fill="#22c55e" opacity="0.4"/>
         <g class="f-a">
           <rect x="12" y="-9" width="6" height="3" fill="#ea580c"/>
           <rect x="15" y="-18" width="3" height="9" fill="#fb923c"/>
@@ -147,13 +168,11 @@
           <rect x="12" y="-9" width="9" height="3" fill="#ea580c"/>
           <rect x="18" y="-15" width="3" height="6" fill="#fb923c"/>
         </g>
-        <!-- Body -->
         <rect x="-9" y="-18" width="21" height="18" fill="#fb923c"/>
         <rect x="-3" y="-12" width="9" height="12" fill="#ffedd5"/>
-        <!-- Sky Collar -->
-        <rect x="-9" y="-18" width="21" height="3" fill="#0ea5e9"/>
+        <!-- Emerald Collar -->
+        <rect x="-9" y="-18" width="21" height="3" fill="#10b981"/>
         <rect x="-3" y="-15" width="3" height="3" fill="#facc15"/>
-        <!-- Raised Waving Paw -->
         <g class="f-a">
           <rect x="-15" y="-21" width="6" height="9" fill="#fb923c"/>
           <rect x="-15" y="-24" width="6" height="3" fill="#ffedd5"/>
@@ -162,38 +181,34 @@
           <rect x="-15" y="-15" width="6" height="6" fill="#fb923c"/>
           <rect x="-15" y="-18" width="6" height="3" fill="#ffedd5"/>
         </g>
-        <!-- Head & Ears -->
         <rect x="-9" y="-33" width="21" height="15" fill="#fb923c"/>
         <rect x="-9" y="-39" width="6" height="6" fill="#ea580c"/>
         <rect x="6" y="-39" width="6" height="6" fill="#ea580c"/>
         <rect x="-6" y="-36" width="3" height="3" fill="#fed7aa"/>
         <rect x="6" y="-36" width="3" height="3" fill="#fed7aa"/>
-        <!-- Cute Eyes & Nose -->
         <rect x="-6" y="-27" width="3" height="3" fill="#1e293b"/>
         <rect x="6" y="-27" width="3" height="3" fill="#1e293b"/>
         <rect x="0" y="-23" width="3" height="2" fill="#f472b6"/>
       </g>
 
-      <!-- Cat Welcome Bubble -->
-      <g transform="translate(510, 48)">
-        <rect x="0" y="0" width="176" height="26" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-        <text x="88" y="16.5" text-anchor="middle" font-size="11" fill="#334155" class="sans">
+      <g transform="translate(510, 50)">
+        <rect x="0" y="0" width="176" height="26" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+        <text x="88" y="16.5" text-anchor="middle" font-size="11" fill="#166534" class="sans">
           mrrp! glad you're here
         </text>
       </g>
     </g>
 
     <!-- ====================================================== -->
-    <!-- ACT 2: CHASE ACROSS THE FLOOR (22% - 56%)              -->
+    <!-- ACT 2: CHASE ACROSS THE GRASSLAND (22% - 56%)          -->
     <!-- ====================================================== -->
     <g class="a-chase">
-      <!-- Sprinting Ginger Cat -->
       <g class="c-cat" shape-rendering="crispEdges">
-        <rect x="-33" y="-6" width="6" height="3" fill="#bae6fd" opacity="0.8"/>
-        <rect x="-42" y="-12" width="4" height="3" fill="#cbd5e1" opacity="0.8"/>
+        <rect x="-33" y="-6" width="6" height="3" fill="#86efac" opacity="0.9"/>
+        <rect x="-42" y="-12" width="4" height="3" fill="#bbf7d0" opacity="0.9"/>
         <rect x="-15" y="-15" width="27" height="9" fill="#fb923c"/>
         <rect x="-24" y="-18" width="9" height="3" fill="#ea580c"/>
-        <rect x="9" y="-15" width="3" height="9" fill="#0ea5e9"/>
+        <rect x="9" y="-15" width="3" height="9" fill="#10b981"/>
         <g class="r-a">
           <rect x="-15" y="-6" width="4" height="6" fill="#ffedd5"/>
           <rect x="9" y="-6" width="4" height="6" fill="#ffedd5"/>
@@ -206,30 +221,30 @@
         <rect x="9" y="-30" width="4" height="6" fill="#ea580c"/>
         <rect x="18" y="-30" width="4" height="6" fill="#ea580c"/>
         <rect x="18" y="-21" width="3" height="3" fill="#1e293b"/>
-        <text x="6" y="-38" text-anchor="middle" font-size="10" fill="#64748b" class="mono">nyoom~</text>
+        <text x="6" y="-38" text-anchor="middle" font-size="10" fill="#15803d" class="mono">nyoom~</text>
       </g>
 
-      <!-- Sprinting Pixel Character -->
       <g class="c-char" shape-rendering="crispEdges">
         <g class="r-a">
           <rect x="-12" y="-18" width="8" height="14" fill="#334155"/>
-          <rect x="-12" y="-4" width="11" height="4" fill="#0284c7"/>
+          <rect x="-12" y="-4" width="11" height="4" fill="#047857"/>
           <rect x="6" y="-18" width="8" height="12" fill="#475569"/>
-          <rect x="6" y="-6" width="11" height="4" fill="#0284c7"/>
+          <rect x="6" y="-6" width="11" height="4" fill="#047857"/>
         </g>
         <g class="r-b">
           <rect x="-3" y="-18" width="8" height="14" fill="#475569"/>
-          <rect x="-3" y="-4" width="11" height="4" fill="#0284c7"/>
+          <rect x="-3" y="-4" width="11" height="4" fill="#047857"/>
           <rect x="3" y="-20" width="8" height="12" fill="#334155"/>
-          <rect x="3" y="-8" width="11" height="4" fill="#0284c7"/>
+          <rect x="3" y="-8" width="11" height="4" fill="#047857"/>
         </g>
-        <rect x="-12" y="-39" width="24" height="21" fill="#38bdf8"/>
-        <rect x="12" y="-36" width="12" height="6" fill="#0284c7"/>
+        <rect x="-12" y="-39" width="24" height="21" fill="#10b981"/>
+        <rect x="12" y="-36" width="12" height="6" fill="#059669"/>
         <rect x="24" y="-36" width="5" height="5" fill="#f7d5c0"/>
         <rect x="-6" y="-60" width="21" height="21" fill="#f7d5c0"/>
-        <rect x="-9" y="-66" width="27" height="9" fill="#334155"/>
+        <rect x="-9" y="-66" width="27" height="9" fill="#059669"/>
+        <rect x="-9" y="-60" width="30" height="3" fill="#047857"/>
         <rect x="9" y="-51" width="3" height="4" fill="#1e293b"/>
-        <text x="6" y="-76" text-anchor="middle" font-size="10.5" fill="#0284c7" class="mono">wait up!!</text>
+        <text x="6" y="-76" text-anchor="middle" font-size="10.5" fill="#047857" class="mono">wait up!!</text>
       </g>
     </g>
 
@@ -237,39 +252,38 @@
     <!-- ACT 3: SITTING TIRED + THOUGHT CLOUD + CAT LOAF        -->
     <!-- ====================================================== -->
     <g class="a-rest">
-      <!-- Sitting Pixel Character at (650, 126) -->
-      <g transform="translate(650, 126)" shape-rendering="crispEdges">
-        <rect x="-15" y="0" width="42" height="3" fill="#cbd5e1"/>
-        <rect x="6" y="-9" width="24" height="9" fill="#475569"/>
-        <rect x="27" y="-12" width="6" height="12" fill="#0284c7"/>
+      <!-- Sitting Pixel Character at (650, 132) -->
+      <g transform="translate(650, 132)" shape-rendering="crispEdges">
+        <rect x="-15" y="0" width="42" height="3" fill="#22c55e" opacity="0.4"/>
+        <rect x="6" y="-9" width="24" height="9" fill="#334155"/>
+        <rect x="27" y="-12" width="6" height="12" fill="#047857"/>
         <g class="breath">
-          <rect x="-15" y="-30" width="24" height="24" fill="#0284c7"/>
-          <rect x="-12" y="-30" width="18" height="21" fill="#38bdf8"/>
-          <rect x="0" y="-24" width="12" height="6" fill="#0284c7"/>
+          <rect x="-15" y="-30" width="24" height="24" fill="#059669"/>
+          <rect x="-12" y="-30" width="18" height="21" fill="#10b981"/>
+          <rect x="0" y="-24" width="12" height="6" fill="#059669"/>
           <rect x="9" y="-18" width="6" height="6" fill="#f7d5c0"/>
           <rect x="-12" y="-51" width="24" height="21" fill="#f7d5c0"/>
-          <rect x="-15" y="-57" width="30" height="9" fill="#334155"/>
-          <rect x="-15" y="-48" width="3" height="6" fill="#334155"/>
+          <rect x="-15" y="-57" width="30" height="9" fill="#059669"/>
+          <rect x="-15" y="-51" width="33" height="3" fill="#047857"/>
           <rect x="-6" y="-42" width="5" height="2" fill="#1e293b"/>
           <rect x="3" y="-42" width="5" height="2" fill="#1e293b"/>
-          <rect x="-1" y="-36" width="4" height="2" fill="#0284c7"/>
+          <rect x="-1" y="-36" width="4" height="2" fill="#047857"/>
         </g>
 
-        <!-- Clean Light Thought Cloud -->
         <g transform="translate(-15, -66)">
           <g class="c-pop">
-            <rect x="9" y="-3" width="5" height="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-            <rect x="0" y="-14" width="7" height="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+            <rect x="9" y="-3" width="5" height="5" fill="#ffffff" stroke="#86efac" stroke-width="1"/>
+            <rect x="0" y="-14" width="7" height="7" fill="#ffffff" stroke="#86efac" stroke-width="1"/>
 
             <g transform="translate(-185, -52)">
-              <rect x="0" y="0" width="318" height="34" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-              <text x="159" y="21" text-anchor="middle" font-size="11.2" fill="#334155" class="sans tl1">
+              <rect x="0" y="0" width="318" height="34" rx="14" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+              <text x="159" y="21" text-anchor="middle" font-size="11.2" fill="#166534" class="sans tl1">
                 catching a cat is harder than fixing bugs...
               </text>
-              <text x="159" y="21" text-anchor="middle" font-size="11.2" fill="#0f172a" class="sans tl2">
+              <text x="159" y="21" text-anchor="middle" font-size="11.2" fill="#064e3b" class="sans tl2">
                 thinking about life, coffee, and what to build next.
               </text>
-              <text x="159" y="21" text-anchor="middle" font-size="11.2" fill="#0284c7" class="sans tl3">
+              <text x="159" y="21" text-anchor="middle" font-size="11.2" fill="#059669" class="sans tl3">
                 feel free to explore the projects below!
               </text>
             </g>
@@ -277,32 +291,30 @@
         </g>
       </g>
 
-      <!-- Warm Ginger Pixel Cat Loaf at (845, 126) -->
-      <g transform="translate(845, 126)" shape-rendering="crispEdges">
-        <rect x="-24" y="0" width="48" height="3" fill="#cbd5e1"/>
+      <!-- Ginger Pixel Cat Loaf in the Grass at (845, 132) -->
+      <g transform="translate(845, 132)" shape-rendering="crispEdges">
+        <rect x="-24" y="0" width="48" height="3" fill="#22c55e" opacity="0.4"/>
         <rect x="18" y="-9" width="6" height="6" fill="#ea580c"/>
         <rect x="21" y="-12" width="3" height="6" fill="#fb923c"/>
         <rect x="-21" y="-18" width="42" height="18" fill="#fb923c"/>
         <rect x="-18" y="-21" width="36" height="3" fill="#fdba74"/>
         <rect x="-15" y="-3" width="6" height="3" fill="#ffedd5"/>
         <rect x="-3" y="-3" width="6" height="3" fill="#ffedd5"/>
-        <rect x="-18" y="-15" width="12" height="3" fill="#0ea5e9"/>
+        <rect x="-18" y="-15" width="12" height="3" fill="#10b981"/>
         <rect x="-24" y="-27" width="18" height="15" fill="#fb923c"/>
         <rect x="-24" y="-33" width="5" height="6" fill="#ea580c"/>
         <rect x="-11" y="-33" width="5" height="6" fill="#ea580c"/>
         <rect x="-22" y="-30" width="3" height="3" fill="#fed7aa"/>
         <rect x="-11" y="-30" width="3" height="3" fill="#fed7aa"/>
-        <!-- Cozy Closed Eyes -->
         <rect x="-21" y="-21" width="4" height="2" fill="#1e293b"/>
         <rect x="-13" y="-21" width="4" height="2" fill="#1e293b"/>
         <rect x="-16" y="-17" width="2" height="2" fill="#f472b6"/>
-        <!-- Sleepy Zzz -->
-        <text x="-12" y="-38" font-size="10" fill="#0ea5e9" class="mono zf1">z</text>
-        <text x="-2" y="-44" font-size="9" fill="#64748b" class="mono zf2">z</text>
-        <text x="6" y="-50" font-size="8" fill="#94a3b8" class="mono zf3">z</text>
+        <text x="-12" y="-38" font-size="10" fill="#059669" class="mono zf1">z</text>
+        <text x="-2" y="-44" font-size="9" fill="#16a34a" class="mono zf2">z</text>
+        <text x="6" y="-50" font-size="8" fill="#4ade80" class="mono zf3">z</text>
       </g>
     </g>
   </g>
 
-  <rect x="1" y="1" width="998" height="152" rx="14" fill="none" stroke="#dbeafe" stroke-width="1.2"/>
+  <rect x="1" y="1" width="998" height="160" rx="14" fill="none" stroke="#bbf7d0" stroke-width="1.2"/>
 </svg>

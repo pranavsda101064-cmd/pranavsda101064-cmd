@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 364" width="100%" height="364" role="img" aria-label="Projects">
   <defs>
     <linearGradient id="wrapBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#f0f9ff"/>
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
     </linearGradient>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
     </linearGradient>
     <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#0ea5e9" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
@@ -24,80 +24,80 @@
     }
   </style>
 
-  <!-- Continuous Light Container (eliminates black gaps between cards) -->
-  <rect x="1" y="1" width="998" height="362" rx="14" fill="url(#wrapBg)" stroke="#dbeafe" stroke-width="1.2"/>
+  <!-- Continuous Emerald-Meadow Container -->
+  <rect x="1" y="1" width="998" height="362" rx="14" fill="url(#wrapBg)" stroke="#bbf7d0" stroke-width="1.2"/>
 
   <!-- Row 1 (y=16) -->
   <!-- Card 1: Project ATLAS (PJ06) -->
   <g transform="translate(16, 16)">
-    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#dbeafe" stroke-width="1.2"/>
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#bbf7d0" stroke-width="1.2"/>
     <rect x="46" y="0" width="220" height="2" fill="url(#accentBar)"/>
-    <circle cx="22" cy="26" r="4" fill="#0ea5e9"/>
-    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#0f172a" class="sans">Project ATLAS (PJ06)</text>
-    <text x="20" y="58" font-size="12" fill="#475569" class="sans">Turns photos and videos into interactive</text>
-    <text x="20" y="76" font-size="12" fill="#475569" class="sans">3D maps and railway inspection reports.</text>
-    <line x1="20" y1="110" x2="292" y2="110" stroke="#e2e8f0" stroke-width="1"/>
-    <text x="20" y="134" font-size="11" fill="#0284c7" class="mono">Python · COLMAP · PyTorch</text>
+    <circle cx="22" cy="26" r="4" fill="#10b981"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#064e3b" class="sans">Project ATLAS (PJ06)</text>
+    <text x="20" y="58" font-size="12" fill="#166534" class="sans">Turns photos and videos into interactive</text>
+    <text x="20" y="76" font-size="12" fill="#166534" class="sans">3D maps and railway inspection reports.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#dcfce7" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#059669" class="mono">Python · COLMAP · PyTorch</text>
   </g>
 
   <!-- Card 2: PJ03 -->
   <g transform="translate(344, 16)">
-    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#dbeafe" stroke-width="1.2"/>
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#bbf7d0" stroke-width="1.2"/>
     <rect x="46" y="0" width="220" height="2" fill="url(#accentBar)"/>
-    <circle cx="22" cy="26" r="4" fill="#0ea5e9"/>
-    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#0f172a" class="sans">PJ03</text>
-    <text x="20" y="58" font-size="12" fill="#475569" class="sans">Vision and voice assistant that detects</text>
-    <text x="20" y="76" font-size="12" fill="#475569" class="sans">people and animals and understands scenes.</text>
-    <line x1="20" y1="110" x2="292" y2="110" stroke="#e2e8f0" stroke-width="1"/>
-    <text x="20" y="134" font-size="11" fill="#0284c7" class="mono">YOLO11n · Qwen3-VL · Python</text>
+    <circle cx="22" cy="26" r="4" fill="#10b981"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#064e3b" class="sans">PJ03</text>
+    <text x="20" y="58" font-size="12" fill="#166534" class="sans">Vision and voice assistant that detects</text>
+    <text x="20" y="76" font-size="12" fill="#166534" class="sans">people and animals and understands scenes.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#dcfce7" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#059669" class="mono">YOLO11n · Qwen3-VL · Python</text>
   </g>
 
   <!-- Card 3: Medha LLM -->
   <g transform="translate(672, 16)">
-    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#dbeafe" stroke-width="1.2"/>
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#bbf7d0" stroke-width="1.2"/>
     <rect x="46" y="0" width="220" height="2" fill="url(#accentBar)"/>
-    <circle cx="22" cy="26" r="4" fill="#0ea5e9"/>
-    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#0f172a" class="sans">Medha LLM</text>
-    <text x="20" y="58" font-size="12" fill="#475569" class="sans">AI blackboard teacher that builds lessons,</text>
-    <text x="20" y="76" font-size="12" fill="#475569" class="sans">draws them, and explains them aloud.</text>
-    <line x1="20" y1="110" x2="292" y2="110" stroke="#e2e8f0" stroke-width="1"/>
-    <text x="20" y="134" font-size="11" fill="#0284c7" class="mono">Python · Ollama · SQLite</text>
+    <circle cx="22" cy="26" r="4" fill="#10b981"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#064e3b" class="sans">Medha LLM</text>
+    <text x="20" y="58" font-size="12" fill="#166534" class="sans">AI blackboard teacher that builds lessons,</text>
+    <text x="20" y="76" font-size="12" fill="#166534" class="sans">draws them, and explains them aloud.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#dcfce7" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#059669" class="mono">Python · Ollama · SQLite</text>
   </g>
 
   <!-- Row 2 (y=190) -->
   <!-- Card 4: SALUS -->
   <g transform="translate(16, 190)">
-    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#dbeafe" stroke-width="1.2"/>
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#bbf7d0" stroke-width="1.2"/>
     <rect x="46" y="0" width="220" height="2" fill="url(#accentBar)"/>
-    <circle cx="22" cy="26" r="4" fill="#6366f1"/>
-    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#0f172a" class="sans">SALUS</text>
-    <text x="20" y="58" font-size="12" fill="#475569" class="sans">Data leak tracker that spots copied files,</text>
-    <text x="20" y="76" font-size="12" fill="#475569" class="sans">traces lineage, and scores security risks.</text>
-    <line x1="20" y1="110" x2="292" y2="110" stroke="#e2e8f0" stroke-width="1"/>
-    <text x="20" y="134" font-size="11" fill="#4f46e5" class="mono">Flutter · Django · scikit-learn</text>
+    <circle cx="22" cy="26" r="4" fill="#059669"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#064e3b" class="sans">SALUS</text>
+    <text x="20" y="58" font-size="12" fill="#166534" class="sans">Data leak tracker that spots copied files,</text>
+    <text x="20" y="76" font-size="12" fill="#166534" class="sans">traces lineage, and scores security risks.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#dcfce7" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#047857" class="mono">Flutter · Django · scikit-learn</text>
   </g>
 
   <!-- Card 5: ZUUM -->
   <g transform="translate(344, 190)">
-    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#dbeafe" stroke-width="1.2"/>
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#bbf7d0" stroke-width="1.2"/>
     <rect x="46" y="0" width="220" height="2" fill="url(#accentBar)"/>
-    <circle cx="22" cy="26" r="4" fill="#6366f1"/>
-    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#0f172a" class="sans">ZUUM</text>
-    <text x="20" y="58" font-size="12" fill="#475569" class="sans">Ride and delivery platform with customer</text>
-    <text x="20" y="76" font-size="12" fill="#475569" class="sans">and driver mobile apps and live routing.</text>
-    <line x1="20" y1="110" x2="292" y2="110" stroke="#e2e8f0" stroke-width="1"/>
-    <text x="20" y="134" font-size="11" fill="#4f46e5" class="mono">Flutter · Django · MapLibre</text>
+    <circle cx="22" cy="26" r="4" fill="#059669"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#064e3b" class="sans">ZUUM</text>
+    <text x="20" y="58" font-size="12" fill="#166534" class="sans">Ride and delivery platform with customer</text>
+    <text x="20" y="76" font-size="12" fill="#166534" class="sans">and driver mobile apps and live routing.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#dcfce7" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#047857" class="mono">Flutter · Django · MapLibre</text>
   </g>
 
   <!-- Card 6: Auto-Corrector -->
   <g transform="translate(672, 190)">
-    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#dbeafe" stroke-width="1.2"/>
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#cardBg)" stroke="#bbf7d0" stroke-width="1.2"/>
     <rect x="46" y="0" width="220" height="2" fill="url(#accentBar)"/>
-    <circle cx="22" cy="26" r="4" fill="#6366f1"/>
-    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#0f172a" class="sans">Auto-Corrector</text>
-    <text x="20" y="58" font-size="12" fill="#475569" class="sans">Web tool and automated runner for fixing</text>
-    <text x="20" y="76" font-size="12" fill="#475569" class="sans">and rewriting highlighted .docx and .pdf files.</text>
-    <line x1="20" y1="110" x2="292" y2="110" stroke="#e2e8f0" stroke-width="1"/>
-    <text x="20" y="134" font-size="11" fill="#4f46e5" class="mono">Python · Automation · Web UI</text>
+    <circle cx="22" cy="26" r="4" fill="#059669"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#064e3b" class="sans">Auto-Corrector</text>
+    <text x="20" y="58" font-size="12" fill="#166534" class="sans">Web tool and automated runner for fixing</text>
+    <text x="20" y="76" font-size="12" fill="#166534" class="sans">and rewriting highlighted .docx and .pdf files.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#dcfce7" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#047857" class="mono">Python · Automation · Web UI</text>
   </g>
 </svg>
