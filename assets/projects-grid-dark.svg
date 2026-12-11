@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 364" width="100%" height="364" role="img" aria-label="Projects Dark">
+  <defs>
+    <linearGradient id="dWrapBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0d1813"/>
+    </linearGradient>
+    <linearGradient id="dCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111c17"/>
+      <stop offset="100%" stop-color="#0d1512"/>
+    </linearGradient>
+    <linearGradient id="dAccentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Seamless GitHub-Dark Container -->
+  <rect x="1" y="1" width="998" height="362" rx="14" fill="url(#dWrapBg)" stroke="#1e3a2c" stroke-width="1.2"/>
+
+  <!-- Row 1 -->
+  <g transform="translate(16, 16)">
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#dCardBg)" stroke="#1e3a2c" stroke-width="1.2"/>
+    <rect x="46" y="0" width="220" height="1.5" fill="url(#dAccentBar)"/>
+    <circle cx="22" cy="26" r="4" fill="#34d399"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#ecfdf5" class="sans">Project ATLAS (PJ06)</text>
+    <text x="20" y="58" font-size="12" fill="#a7f3d0" class="sans">Turns photos and videos into interactive</text>
+    <text x="20" y="76" font-size="12" fill="#a7f3d0" class="sans">3D maps and railway inspection reports.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#1b3328" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#34d399" class="mono">Python · COLMAP · PyTorch</text>
+  </g>
+
+  <g transform="translate(344, 16)">
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#dCardBg)" stroke="#1e3a2c" stroke-width="1.2"/>
+    <rect x="46" y="0" width="220" height="1.5" fill="url(#dAccentBar)"/>
+    <circle cx="22" cy="26" r="4" fill="#34d399"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#ecfdf5" class="sans">PJ03</text>
+    <text x="20" y="58" font-size="12" fill="#a7f3d0" class="sans">Vision and voice assistant that detects</text>
+    <text x="20" y="76" font-size="12" fill="#a7f3d0" class="sans">people and animals and understands scenes.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#1b3328" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#34d399" class="mono">YOLO11n · Qwen3-VL · Python</text>
+  </g>
+
+  <g transform="translate(672, 16)">
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#dCardBg)" stroke="#1e3a2c" stroke-width="1.2"/>
+    <rect x="46" y="0" width="220" height="1.5" fill="url(#dAccentBar)"/>
+    <circle cx="22" cy="26" r="4" fill="#34d399"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#ecfdf5" class="sans">Medha LLM</text>
+    <text x="20" y="58" font-size="12" fill="#a7f3d0" class="sans">AI blackboard teacher that builds lessons,</text>
+    <text x="20" y="76" font-size="12" fill="#a7f3d0" class="sans">draws them, and explains them aloud.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#1b3328" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#34d399" class="mono">Python · Ollama · SQLite</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(16, 190)">
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#dCardBg)" stroke="#1e3a2c" stroke-width="1.2"/>
+    <rect x="46" y="0" width="220" height="1.5" fill="url(#dAccentBar)"/>
+    <circle cx="22" cy="26" r="4" fill="#10b981"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#ecfdf5" class="sans">SALUS</text>
+    <text x="20" y="58" font-size="12" fill="#a7f3d0" class="sans">Data leak tracker that spots copied files,</text>
+    <text x="20" y="76" font-size="12" fill="#a7f3d0" class="sans">traces lineage, and scores security risks.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#1b3328" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#6ee7b7" class="mono">Flutter · Django · scikit-learn</text>
+  </g>
+
+  <g transform="translate(344, 190)">
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#dCardBg)" stroke="#1e3a2c" stroke-width="1.2"/>
+    <rect x="46" y="0" width="220" height="1.5" fill="url(#dAccentBar)"/>
+    <circle cx="22" cy="26" r="4" fill="#10b981"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#ecfdf5" class="sans">ZUUM</text>
+    <text x="20" y="58" font-size="12" fill="#a7f3d0" class="sans">Ride and delivery platform with customer</text>
+    <text x="20" y="76" font-size="12" fill="#a7f3d0" class="sans">and driver mobile apps and live routing.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#1b3328" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#6ee7b7" class="mono">Flutter · Django · MapLibre</text>
+  </g>
+
+  <g transform="translate(672, 190)">
+    <rect x="0" y="0" width="312" height="158" rx="12" fill="url(#dCardBg)" stroke="#1e3a2c" stroke-width="1.2"/>
+    <rect x="46" y="0" width="220" height="1.5" fill="url(#dAccentBar)"/>
+    <circle cx="22" cy="26" r="4" fill="#10b981"/>
+    <text x="34" y="30" font-size="14.5" font-weight="600" fill="#ecfdf5" class="sans">Auto-Corrector</text>
+    <text x="20" y="58" font-size="12" fill="#a7f3d0" class="sans">Web tool and automated runner for fixing</text>
+    <text x="20" y="76" font-size="12" fill="#a7f3d0" class="sans">and rewriting highlighted .docx and .pdf files.</text>
+    <line x1="20" y1="110" x2="292" y2="110" stroke="#1b3328" stroke-width="1"/>
+    <text x="20" y="134" font-size="11" fill="#6ee7b7" class="mono">Python · Automation · Web UI</text>
+  </g>
+</svg>
