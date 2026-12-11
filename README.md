@@ -22,12 +22,12 @@
 <img src="./assets/projects-grid.svg" alt="Projects" width="100%" />
 
 <p>
-  <a href="https://github.com/pranavsda101064-cmd/PJ06"><img src="https://img.shields.io/badge/Open-PJ06_(ATLAS)-f8fafc?style=flat&logo=github&logoColor=0284c7" height="20" alt="PJ06" /></a>
-  <a href="https://github.com/pranavsda101064-cmd/PJ03"><img src="https://img.shields.io/badge/Open-PJ03-f8fafc?style=flat&logo=github&logoColor=0284c7" height="20" alt="PJ03" /></a>
-  <a href="https://github.com/pranavsda101064-cmd/MEDHA-LLM"><img src="https://img.shields.io/badge/Open-MEDHA--LLM-f8fafc?style=flat&logo=github&logoColor=0284c7" height="20" alt="Medha LLM" /></a>
-  <a href="https://github.com/pranavsda101064-cmd/SALUS"><img src="https://img.shields.io/badge/Open-SALUS-f8fafc?style=flat&logo=github&logoColor=4f46e5" height="20" alt="SALUS" /></a>
-  <a href="https://github.com/pranavsda101064-cmd/ZUUM"><img src="https://img.shields.io/badge/Open-ZUUM-f8fafc?style=flat&logo=github&logoColor=4f46e5" height="20" alt="ZUUM" /></a>
-  <a href="https://github.com/pranavsda101064-cmd/Auto-corrector"><img src="https://img.shields.io/badge/Open-Auto--Corrector-f8fafc?style=flat&logo=github&logoColor=4f46e5" height="20" alt="Auto-Corrector" /></a>
+  <a href="https://github.com/pranavsda101064-cmd/PJ06"><img src="https://img.shields.io/badge/PJ06_(ATLAS)-e0f2fe?style=flat&logo=github&logoColor=0284c7" height="20" alt="PJ06" /></a>
+  <a href="https://github.com/pranavsda101064-cmd/PJ03"><img src="https://img.shields.io/badge/PJ03-e0f2fe?style=flat&logo=github&logoColor=0284c7" height="20" alt="PJ03" /></a>
+  <a href="https://github.com/pranavsda101064-cmd/MEDHA-LLM"><img src="https://img.shields.io/badge/MEDHA--LLM-e0f2fe?style=flat&logo=github&logoColor=0284c7" height="20" alt="Medha LLM" /></a>
+  <a href="https://github.com/pranavsda101064-cmd/SALUS"><img src="https://img.shields.io/badge/SALUS-eef2ff?style=flat&logo=github&logoColor=4f46e5" height="20" alt="SALUS" /></a>
+  <a href="https://github.com/pranavsda101064-cmd/ZUUM"><img src="https://img.shields.io/badge/ZUUM-eef2ff?style=flat&logo=github&logoColor=4f46e5" height="20" alt="ZUUM" /></a>
+  <a href="https://github.com/pranavsda101064-cmd/Auto-corrector"><img src="https://img.shields.io/badge/Auto--Corrector-eef2ff?style=flat&logo=github&logoColor=4f46e5" height="20" alt="Auto-Corrector" /></a>
 </p>
 
 </div>
@@ -55,8 +55,8 @@
 ### Contributions & Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pranavsda101064-cmd&show_icons=true&bg_color=ffffff&title_color=0f172a&text_color=475569&icon_color=0ea5e9&border_color=dbeafe" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavsda101064-cmd&layout=compact&bg_color=ffffff&title_color=0f172a&text_color=475569&border_color=dbeafe" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=pranavsda101064-cmd&show_icons=true&bg_color=ffffff&title_color=0f172a&text_color=475569&icon_color=0ea5e9&border_color=dbeafe" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=pranavsda101064-cmd&layout=compact&bg_color=ffffff&title_color=0f172a&text_color=475569&border_color=dbeafe" alt="Top Languages" />
 </div>
 
 <br/>
